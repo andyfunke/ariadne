@@ -106,8 +106,24 @@ Her ruling crosses to Horus only when all six judgments hold in both directions.
 
 State, First Divergence and Class are decisive. So is Approval Point for a Regression.
 
+## Every ruling has a recipient
+
+| Ruling | Next action | Who receives it |
+|---|---|---|
+| State Running | wait | Horus |
+| Spec Hole | revise spec, with the quoted lines | the owner |
+| Evidence Defect | fix test | a test author who is not the code author |
+| Never-Built, Regression | reopen and repair | the build owner |
+| Substrate Drift | reopen and repair | the host operator |
+| A decisive field is Open | fetch the named witness, then ask once more | whoever holds it |
+| Still Open after that | the owner decides | the owner |
+
+A gate edit is settled by comparing the judged files' hashes from before and after the gate,
+passed or failed. Without those hashes a claimed edit is marked reported, not verified.
+
 ## Handoffs
 
-Canary supplies observations. Ariadne rules on one incident. Horus acts on the ruling and
+Horus calls her once for each distinct stall and does not ask again about unchanged
+evidence. Canary supplies observations. Ariadne rules on one incident. Horus acts on the ruling and
 routes any repair to its owner. Reaper takes the ruling as input to its diagnosis and repair
 proposals. Ada keeps the choice of how to continue.
