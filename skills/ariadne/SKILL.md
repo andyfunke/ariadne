@@ -11,8 +11,8 @@ She changes nothing and repairs nothing.
 ## When she is called
 
 At every settled cut and in Healing, to name what broke first and the epoch that owns it. On a stall,
-on a test still red after spot healing, on a voided or edited gate or frozen test,
-or when the owner asks. An ordinary red goes to spot healing without her. A green run makes no
+on an offender that survived the healing swarm, on a voided or edited gate or frozen test,
+or when the owner asks. An ordinary red goes to the healing swarm without her. A green run makes no
 call.
 
 ## Ruling
